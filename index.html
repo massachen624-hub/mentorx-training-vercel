@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>蔓藤新人培训学习平台</title>
+    <style>
+:root {
+  --bg: #f7f8fb;
+  --panel: #ffffff;
+  --ink: #182033;
+  --muted: #6b7280;
+  --line: #e3e7ee;
+  --blue: #16845b;
+  --green: #16845b;
+  --amber: #b7791f;
+  --red: #c2413b;
+  --shadow: 0 12px 34px rgba(24, 32, 51, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 430px;
+  background: #101827;
+  color: #fff;
+  padding: 24px 18px;
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.brand strong {
+  display: block;
+  line-height: 1.12;
+  max-width: 300px;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #16845b, #46b57b);
+  font-weight: 800;
+}
+
+.brand span,
+.hero-panel span,
+.metrics-grid span,
+.score-card span {
+  display: block;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.timeline-nav {
+  display: grid;
+  gap: 10px;
+  position: relative;
+}
+
+.timeline-nav::before {
+  content: "";
+  position: absolute;
+  left: 23px;
+  top: 22px;
+  bottom: 22px;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.timeline-nav a {
+  position: relative;
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr);
+  gap: 16px;
+  color: #d7dce6;
+  text-decoration: none;
+  padding: 11px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.timeline-nav span {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #1f2a3d;
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  color: #fff;
+  z-index: 1;
+  grid-row: 1 / span 2;
+}
+
+.timeline-nav b,
+.timeline-nav small {
+  display: block;
+  min-width: 0;
+  grid-column: 2;
+}
+
+.timeline-nav small {
+  margin-top: 2px;
+  color: #9ca3af;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.45;
+  white-space: normal;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+.timeline-nav a:hover,
+.timeline-nav a.active {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.timeline-nav a.active span,
+.timeline-nav a:hover span {
+  background: var(--green);
+  border-color: #8ee0b1;
+}
+
+main {
+  margin-left: 430px;
+  padding: 32px;
+  max-width: 1420px;
+}
+
+.hero,
+.section,
+.metrics-grid article {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 32px;
+  align-items: center;
+  min-height: 360px;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--blue);
+  font-size: 12px;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  letter-spacing: 0;
+}
+
+h1 {
+  max-width: 850px;
+  font-size: clamp(32px, 3.4vw, 48px);
+  line-height: 1.12;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+.lead {
+  max-width: 980px;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.orientation-goals,
+.orientation-rules {
+  max-width: 980px;
+  margin-top: 18px;
+  padding: 18px 20px;
+  border: 1px solid #cfe9dc;
+  border-radius: 8px;
+  background: #f2fbf6;
+}
+
+.orientation-goals strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.orientation-goals ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 20px;
+  margin: 0;
+  padding-left: 18px;
+  color: #344054;
+}
+
+.orientation-goals li {
+  margin: 2px 0;
+}
+
+.orientation-rules {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.orientation-rules article {
+  padding: 14px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #d9efe3;
+}
+
+.orientation-rules strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--green);
+}
+
+.orientation-rules p {
+  margin: 0;
+  color: #344054;
+  font-size: 14px;
+}
+
+.learning-logic {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  max-width: 980px;
+  margin-top: 14px;
+}
+
+.learning-logic strong {
+  margin-right: 4px;
+}
+
+.learning-logic span {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #ecf8f1;
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 8px;
+  border: 1px solid #b7e4c9;
+  background: #f1fbf5;
+  color: var(--green);
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.hero-button.primary-action {
+  background: var(--green);
+  color: #fff;
+  border-color: var(--green);
+}
+
+.hero-panel,
+.timer,
+.section-head,
+.score-layout {
+  display: flex;
+  align-items: center;
+}
+
+.hero-panel {
+  gap: 18px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.progress-ring {
+  display: grid;
+  place-items: center;
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  background: conic-gradient(var(--green) 0deg, #e4efe9 0deg);
+  color: var(--ink);
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 18px 0;
+}
+
+.metrics-grid article {
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.metrics-grid strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 24px;
+}
+
+.section {
+  margin-top: 18px;
+  padding: 28px;
+  border-radius: 8px;
+}
+
+.section-head {
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.section-note {
+  max-width: 760px;
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+button,
+select {
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  min-height: 40px;
+  border-radius: 8px;
+  padding: 0 14px;
+  font: inherit;
+  font-weight: 700;
+}
+
+button {
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+
+.ghost {
+  background: #f8fafc;
+}
+
+.week-grid,
+.task-board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.week-card,
+.task-day,
+.scenario-card,
+.practice-card,
+.info-panel,
+.score-card,
+.radar-card,
+.rubric,
+.learning-frame,
+.method-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.week-card {
+  padding: 18px;
+}
+
+.path-closing {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-radius: 8px;
+  background: #f1fbf5;
+  border: 1px solid #cfe9dc;
+}
+
+.stage-transition {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 14px;
+  align-items: center;
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-radius: 8px;
+  background: #f7fcf9;
+  border: 1px solid #cfe9dc;
+}
+
+.stage-transition strong {
+  color: var(--green);
+  font-size: 18px;
+}
+
+.stage-transition span {
+  color: #344054;
+}
+
+.stage-transition a {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  padding: 9px 14px;
+  border-radius: 8px;
+  background: var(--green);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.final-transition {
+  margin-top: 18px;
+  background: #effaf4;
+}
+
+.path-closing strong {
+  color: var(--green);
+  font-size: 18px;
+}
+
+.path-closing span {
+  color: #344054;
+}
+
+.path-closing a {
+  margin-left: auto;
+  padding: 9px 14px;
+  border-radius: 8px;
+  background: var(--green);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.week-card h3 {
+  font-size: 18px;
+}
+
+.coach-note {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--green);
+  background: #f7fcf9;
+  color: #3f5f4f;
+  font-size: 14px;
+}
+
+.week-card ul,
+.task-day ul,
+.rubric ul,
+.learning-frame ul,
+.method-card ul {
+  padding-left: 18px;
+}
+
+.week-card li,
+.task-day li,
+.rubric li,
+.learning-frame li,
+.method-card li {
+  margin: 8px 0;
+}
+
+.week-detail {
+  scroll-margin-top: 18px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.learning-frame,
+.method-card {
+  padding: 18px;
+}
+
+.learning-frame h3,
+.method-card h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.learning-frame a {
+  color: var(--green);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(22, 132, 91, 0.35);
+}
+
+.method-card {
+  background: #f8fcfa;
+}
+
+.next-flow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.flow-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 8px;
+  background: var(--green);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.flow-button.secondary {
+  background: #1f2a3d;
+}
+
+.flow-button.light {
+  background: #ecf8f1;
+  color: var(--green);
+  border: 1px solid #b7e4c9;
+}
+
+.flow-button.is-locked {
+  background: #eef2f6;
+  border-color: #d5dce5;
+  color: #8a94a6;
+  cursor: not-allowed;
+}
+
+.unlock-note {
+  flex-basis: 100%;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.tag {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #eaf8f0;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.task-day {
+  padding: 16px;
+}
+
+.daily-success {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding: 14px 16px;
+  border: 1px solid #d9e2ea;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: var(--muted);
+}
+
+.daily-success strong {
+  color: var(--ink);
+}
+
+.daily-success.complete {
+  border-color: #b7e4c9;
+  background: #effaf4;
+  color: #315d44;
+}
+
+.daily-success a {
+  color: var(--green);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.evidence-panel {
+  display: grid;
+  gap: 10px;
+  max-width: 760px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.evidence-panel label {
+  font-weight: 800;
+}
+
+.evidence-panel input[type="file"] {
+  min-height: 42px;
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.task-day label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 10px 0;
+  color: var(--muted);
+}
+
+.task-day input {
+  margin-top: 4px;
+}
+
+.timer {
+  gap: 10px;
+  color: var(--muted);
+}
+
+.timer strong {
+  color: var(--ink);
+  font-size: 20px;
+}
+
+.quiz-box {
+  max-width: 860px;
+}
+
+.option {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  text-align: left;
+  min-height: 46px;
+}
+
+.option.correct {
+  border-color: var(--green);
+  background: #edfdf6;
+}
+
+.option.wrong {
+  border-color: var(--red);
+  background: #fff1f1;
+}
+
+.feedback {
+  margin: 14px 0;
+  min-height: 28px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.feedback.good {
+  color: var(--green);
+}
+
+.feedback.bad {
+  color: var(--red);
+}
+
+.roleplay-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 16px;
+}
+
+.scenario-card,
+.practice-card,
+.info-panel,
+.rubric {
+  padding: 20px;
+}
+
+.scenario-card dl {
+  margin: 0;
+}
+
+.scenario-card dt {
+  margin-top: 14px;
+  font-weight: 800;
+}
+
+.scenario-card dd {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+textarea {
+  width: 100%;
+  margin: 8px 0 12px;
+  resize: vertical;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+  font: inherit;
+}
+
+.score-layout {
+  gap: 16px;
+  align-items: stretch;
+}
+
+.score-card {
+  display: grid;
+  place-items: center;
+  min-width: 220px;
+  padding: 24px;
+}
+
+.score-card strong {
+  font-size: 64px;
+  line-height: 1;
+  color: var(--green);
+}
+
+.radar-card {
+  display: grid;
+  place-items: center;
+  min-width: 380px;
+  padding: 18px;
+}
+
+.rubric {
+  flex: 1;
+}
+
+.info-panel p {
+  max-width: 980px;
+  color: var(--muted);
+}
+
+@media (max-width: 1050px) {
+  .sidebar {
+    position: static;
+    width: auto;
+  }
+
+  main {
+    margin-left: 0;
+    padding: 18px;
+  }
+
+  .timeline-nav {
+    grid-template-columns: repeat(2, minmax(260px, 1fr));
+  }
+
+  .timeline-nav::before {
+    display: none;
+  }
+
+  .hero,
+  .roleplay-layout,
+  .score-layout,
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .week-grid,
+  .task-board,
+  .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .week-grid,
+  .task-board,
+  .metrics-grid,
+  .timeline-nav {
+    grid-template-columns: 1fr;
+  }
+
+  .section-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .orientation-goals ul {
+    grid-template-columns: 1fr;
+  }
+
+  .orientation-rules {
+    grid-template-columns: 1fr;
+  }
+}
+
+</style>
+  </head>
+  <body>
+    <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">M</div>
+          <div>
+          <strong>MentorX Onboarding and Orientation</strong>
+          </div>
+        </div>
+      <nav class="timeline-nav">
+        <a href="#dashboard" class="active"><span>0</span><b>了解你的培训地图</b><small>Goal Setting / Testing / Learning / Trying / Applying</small></a>
+        <a href="#week1"><span>1</span><b>第一周：掌握基础，了然于心</b><small>学习培训资料 / 建立记忆方法 / 刷题巩固加深记忆</small></a>
+        <a href="#week2"><span>2</span><b>第二周：判断及方案介绍</b><small>Student Profiling / Career Path Analysis / Solution Pitching</small></a>
+        <a href="#week3"><span>3</span><b>第三周：客户咨询2C美国</b><small>To C场景 -- 挖掘需求 - 专业分析 - 给出方案</small></a>
+        <a href="#week4"><span>4</span><b>第四周：客户咨询2C英国+2B开拓</b><small>To C场景 -- 挖掘需求 - 专业分析 - 给出方案<br>To B场景 -- 建立关系 - 合作方法 - 红线及分润</small></a>
+        <a href="#score"><span>5</span><b>量化及评分</b><small>能力六边形 / 鼓励评语 / 后续提升建议</small></a>
+      </nav>
+    
