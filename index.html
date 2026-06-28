@@ -869,4 +869,1010 @@ textarea {
         <a href="#week4"><span>4</span><b>第四周：客户咨询2C英国+2B开拓</b><small>To C场景 -- 挖掘需求 - 专业分析 - 给出方案<br>To B场景 -- 建立关系 - 合作方法 - 红线及分润</small></a>
         <a href="#score"><span>5</span><b>量化及评分</b><small>能力六边形 / 鼓励评语 / 后续提升建议</small></a>
       </nav>
-    
+    </aside>
+
+    <main>
+      <section id="dashboard" class="hero">
+        <div>
+          <p class="eyebrow">Onboard Orientation</p>
+          <h1>欢迎加入蔓藤教育，开启你的新人4周成长旅程</h1>
+          <p class="lead">
+            你好，欢迎你加入蔓藤教育。我们相信，每一位新人都值得被清晰地带入业务、产品、客户和团队协作之中。接下来的4周，你将在这里完成系统学习、每日任务、概念测验和Role Play练习；第5周开始，将由资深蔓藤人带教你进入真实咨询与实操任务，逐步走向独立、专业和成功。
+          </p>
+          <div class="orientation-rules">
+            <article>
+              <strong>1. 你将完成4周系统培训</strong>
+              <p>在此过程中，我会全程陪伴你，希望你在这个账号中完成自己的Orientation。第5周开始，会有资深蔓藤人带教你进入真实咨询与实操任务。</p>
+            </article>
+            <article>
+              <strong>2. 你的整体目标</strong>
+              <p>理解公司与文化，掌握产品和身份政策，学会判断学生画像，能讲清专业路径、导师和成功案例，并逐步完成To C客户咨询与To B合作方沟通。</p>
+            </article>
+            <article>
+              <strong>3. 积分与通关</strong>
+              <p>学习过程和结果都会积分。你最终可以通关，也会看到不同维度的小分，知道自己哪些能力已经扎实，哪些能力还需要继续提高。</p>
+            </article>
+            <article>
+              <strong>4. 每个动作都有成长记录</strong>
+              <p>学前小测、阅读资料时长、每日学习笔记、刷题、Mock、上传真人Role或截图证明，都能形成积分。最后系统会生成能力评分，帮助你看见学习后的“战斗力”。</p>
+            </article>
+          </div>
+          <div class="learning-logic">
+            <strong>推荐学习顺序</strong>
+            <span>学前小测</span>
+            <span>阅读资料</span>
+            <span>写学习笔记</span>
+            <span>解锁刷题</span>
+            <span>Mock练习</span>
+            <span>真人Role</span>
+            <span>上传证明</span>
+            <span>复盘得分</span>
+          </div>
+          <div class="hero-actions">
+            <a class="hero-button primary-action" href="#quiz" id="startPretest">先做学前小测</a>
+            <a class="hero-button" href="#week1">了解第一周学习步骤</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="progress-ring" id="overallRing">0%</div>
+          <div>
+            <strong>综合完成度</strong>
+            <span>阅读、测验、Role Play 和每周考核合并计算</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics-grid">
+        <article>
+          <span>阅读时间</span>
+          <strong id="readingMinutes">0 分钟</strong>
+        </article>
+        <article>
+          <span>答题正确</span>
+          <strong id="quizMetric">0 / 0</strong>
+        </article>
+        <article>
+          <span>Role Play</span>
+          <strong id="roleplayMetric">0 分</strong>
+        </article>
+        <article>
+          <span>学习证明</span>
+          <strong id="stageMetric">0 项</strong>
+        </article>
+      </section>
+
+      <section id="path" class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Learning Path</p>
+            <h2>四周学习目标</h2>
+          </div>
+          <button id="resetBtn" class="ghost">重置进度</button>
+        </div>
+        <div class="week-grid" id="weekGrid"></div>
+        <div class="path-closing">
+          <strong>你已经理解这趟旅程的地图了。</strong>
+          <span>好，那就让我们开始吧。从第一周开始，稳稳地开启你的蔓藤学习旅程。</span>
+          <a href="#week1">进入第一周</a>
+        </div>
+      </section>
+
+      <section id="week1" class="section week-detail"></section>
+      <section id="week2" class="section week-detail"></section>
+      <section id="week3" class="section week-detail"></section>
+      <section id="week4" class="section week-detail"></section>
+
+      <section id="daily" class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Daily Tasks</p>
+            <h2>每日任务清单</h2>
+            <p class="section-note">每天建议按照“阅读资料 → 写学习笔记 → 完成任务 → 刷题复习 → Mock或真人Role → 上传证明 → 与带教人复盘”的顺序推进。完成勾选后，总览分数会自动更新。</p>
+          </div>
+          <div class="timer">
+            <span id="timerState">阅读计时中</span>
+            <strong id="timerText">00:00</strong>
+          </div>
+        </div>
+        <div class="daily-success" id="dailySuccess">
+          <strong>今日学习提醒</strong>
+          <span>完成任意一天的任务，或达到今日建议学习时长后，这里会给你一个阶段性反馈，并提示下一步如何拿到更多积分。</span>
+        </div>
+        <div class="task-board" id="taskBoard"></div>
+      </section>
+
+      <section id="quiz" class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Concept Check</p>
+            <h2>概念选择题</h2>
+          </div>
+          <select id="quizWeek"></select>
+        </div>
+        <div class="quiz-box">
+          <div id="questionCard"></div>
+          <div id="quizFeedback" class="feedback"></div>
+          <button id="nextQuestion" class="primary">下一题</button>
+        </div>
+      </section>
+
+      <section id="roleplay" class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Mock System</p>
+            <h2>案例 Role Play 练习</h2>
+          </div>
+          <select id="scenarioSelect"></select>
+        </div>
+        <div class="roleplay-layout">
+          <article class="scenario-card" id="scenarioCard"></article>
+          <article class="practice-card">
+            <label for="roleplayAnswer">你的应答</label>
+            <textarea id="roleplayAnswer" rows="10" placeholder="写下你会如何回应客户或合作方。系统会根据关键词覆盖、结构完整度和风险意识给出练习分。"></textarea>
+            <button id="scoreRoleplay" class="primary">提交模拟</button>
+            <div id="roleplayResult" class="feedback"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="evidence" class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Evidence & Points</p>
+            <h2>上传练习证明</h2>
+            <p class="section-note">刷题、Mock、找前辈Role，最后都可以用截图或简短记录作为学习证据。这里先做本地记录，方便带教人复盘。</p>
+          </div>
+        </div>
+        <div class="evidence-panel">
+          <label for="evidenceType">证明类型</label>
+          <select id="evidenceType">
+            <option value="刷题截图">刷题截图</option>
+            <option value="Mock练习截图">Mock练习截图</option>
+            <option value="真人Role复盘">真人Role复盘</option>
+            <option value="每日学习笔记">每日学习笔记</option>
+            <option value="周测评结果">周测评结果</option>
+          </select>
+          <label for="evidenceNote">学习记录</label>
+          <textarea id="evidenceNote" rows="4" placeholder="例如：今天完成第一周产品题复习，错题集中在退费条款和适合学生画像；已找前辈Role一次。"></textarea>
+          <label for="evidenceFile">上传截图</label>
+          <input id="evidenceFile" type="file" accept="image/*" />
+          <button id="saveEvidence" class="primary">保存证明并加分</button>
+          <div id="evidenceResult" class="feedback"></div>
+        </div>
+      </section>
+
+      <section id="score" class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Evaluation</p>
+            <h2>量化评分模型</h2>
+          </div>
+        </div>
+        <div class="score-layout">
+          <div class="score-card">
+            <strong id="finalScore">0</strong>
+            <span>培训总分 / 100</span>
+          </div>
+          <div class="radar-card">
+            <canvas id="abilityRadar" width="360" height="300"></canvas>
+          </div>
+          <div class="rubric" id="rubric"></div>
+        </div>
+        <div class="stage-transition final-transition">
+          <strong>恭喜你，已经完成这段Orientation旅程。</strong>
+          <span>接下来，请带着你的能力图、积分和复盘建议进入第5周带教。愿你在真实咨询中继续练习、继续提问、继续成长，慢慢成为让学生和伙伴都信任的蔓藤人。</span>
+          <a href="#dashboard">回到培训地图</a>
+        </div>
+      </section>
+
+      <section id="feishu" class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Feishu Materials</p>
+            <h2>飞书资料处理建议</h2>
+          </div>
+        </div>
+        <div class="info-panel">
+          <p>
+            当前环境没有直接的飞书云盘连接器，无法绕过权限读取私有文件。最快方案是把重点文件夹中的资料批量导出为 PDF、Word、Excel 或 Markdown 后放入本地 Mentorx 文件夹。
+          </p>
+          <p>
+            如果文件无法下载，可以在飞书文档中复制正文、智能纪要或目录到一个新的 Word/Markdown 文件；视频纪要优先复制“总结、行动项、问答片段”。这些内容放进本地文件夹后，我可以继续补全题库和 Role Play 话术。
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+const plan = [
+  {
+    week: 1,
+    title: "公司、文化与产品基础",
+    goal: "能完整说明蔓藤是什么、优势在哪里，并掌握美英核心身份和产品线。",
+    topics: ["公司概况", "愿景使命价值观", "CPT / OPT / H1B", "PSW / Skilled Worker / HPI", "美英中产品体系"],
+    test: "闭卷口述公司介绍、核心文化、身份政策和随机1-2个产品细节。",
+    encouragement: "第一周不用急着像老员工一样熟练，先把蔓藤是谁、为什么值得信任讲清楚。"
+  },
+  {
+    week: 2,
+    title: "专业方向、案例与方案推荐",
+    goal: "能根据学生背景推荐方案，并讲清热门专业路径、企业、岗位要求、导师与成功案例。",
+    topics: ["学生画像判断", "五大热门专业", "成功案例故事", "导师背景", "Pro / VIP / 背提 / 实习搭配"],
+    test: "给定学生画像，输出专业分析、产品组合、案例和导师举例。",
+    encouragement: "这一周的重点是把资料变成判断力：先诊断学生，再推荐产品。"
+  },
+  {
+    week: 3,
+    title: "To C 咨询 Role Play",
+    goal: "能围绕客户痛点完成咨询，处理大厂、价格、企业质量、规划方式等异议。",
+    topics: ["咨询开场", "需求诊断", "产品价值表达", "异议处理", "促签收口"],
+    test: "以签约为目标完成美国方向 To C Role Play。",
+    encouragement: "Role Play的目标不是背话术，而是听懂客户担心什么，再给出可信路径。"
+  },
+  {
+    week: 4,
+    title: "To B 合作方 Role Play",
+    goal: "能与机构合作方沟通产品、返佣、红线、培训计划和大机构维护策略。",
+    topics: ["四大合作框架", "合作产品报价", "20%返佣", "私单红线", "机构维护十问"],
+    test: "模拟合作方拜访，处理返佣议价、物料、产品差异和案例追问。",
+    encouragement: "B端合作要稳：专业、合规、长期主义，比一时成交更重要。"
+  }
+];
+
+const dailyTasks = [
+  ["HR Onboard 与飞书/系统设置", "阅读品牌书和公司介绍", "整理公司优势话术", "完成公司文化概念题"],
+  ["学习美国产品价格表", "学习英国产品与身份政策", "梳理CPT/OPT/H1B对比", "准备第一周口述考核"],
+  ["学习五大专业基础", "各专业整理2个代表企业", "每个专业记1个导师", "完成第二周方案题"],
+  ["阅读成功案例", "练习学生画像判断", "完成产品推荐模拟", "复盘导师反馈"],
+  ["学习To C常见异议", "完成3组客户问答", "练习价值表达和促签", "提交Role Play录音或文字"],
+  ["学习To B合作框架", "整理返佣和红线说明", "设计合作方拜访计划", "完成第四周Role Play"],
+  ["第五周实操准备", "参与真实咨询旁听", "跟进CRM记录", "提交复盘和能力评估"]
+];
+
+const questions = [
+  {
+    week: 0,
+    q: "学前小测：CPT更接近哪一种概念？",
+    options: ["F1学生在学习期间参加与专业相关实习的许可", "英国毕业生签证", "美国永久居民身份", "企业返佣规则"],
+    answer: 0,
+    note: "学前小测用于判断你已有的留学就业基础。"
+  },
+  {
+    week: 0,
+    q: "学前小测：OPT通常对应哪个阶段？",
+    options: ["毕业后在美国合法工作的许可", "高中申请本科", "机构合作返点", "公司文化价值观"],
+    answer: 0,
+    note: "如果你已经知道OPT，第一周身份政策会更容易。"
+  },
+  {
+    week: 0,
+    q: "学前小测：客户咨询中最先应该做什么？",
+    options: ["诊断学生背景、目标和时间线", "直接报价", "立刻承诺大厂", "跳过需求沟通"],
+    answer: 0,
+    note: "咨询不是背产品，而是先理解客户。"
+  },
+  {
+    week: 0,
+    q: "学前小测：一个完整成功案例通常不包括哪一项？",
+    options: ["办公室装修风格", "学生背景", "蔓藤服务动作", "最终录取或Offer结果"],
+    answer: 0,
+    note: "成功案例要能支持咨询中的信任建立。"
+  },
+  {
+    week: 0,
+    q: "学前小测：To B合作中遇到私单要求应如何处理？",
+    options: ["坚决拒绝并说明合规红线", "私下沟通", "绕过公司流程", "默认同意"],
+    answer: 0,
+    note: "红线意识会贯穿第四周和真实合作。"
+  },
+  {
+    week: 1,
+    q: "蔓藤教育的核心定位最准确的是哪一项？",
+    options: ["为全球中国留学生提供职业规划、实习、就业与背景提升解决方案", "只销售固定实习岗位", "只做留学申请文书", "只提供录播课程"],
+    answer: 0,
+    note: "资料强调蔓藤打造从成功留学到留学成功的完整产业链。"
+  },
+  {
+    week: 1,
+    q: "蔓藤的方法论六步曲包含哪组内容？",
+    options: ["设定目标、差距分析、规划路径、职业培训、能力测评、岗位匹配", "报名、缴费、上课、考试、毕业、退款", "流量、转化、交付、复购、投放、获客", "简历、面试、背调、签证、工资、入职"],
+    answer: 0,
+    note: "这是第一周考核的核心文化与方法论。"
+  },
+  {
+    week: 1,
+    q: "OPT常规有效期通常是多久，STEM专业可额外延期多久？",
+    options: ["12个月，可额外24个月", "6个月，可额外12个月", "24个月，不可延期", "3年，可额外3年"],
+    answer: 0,
+    note: "常规OPT为12个月，STEM Extension通常为24个月。"
+  },
+  {
+    week: 1,
+    q: "英国Graduate Visa的特点是？",
+    options: ["毕业后可工作，本科/硕士一般2年，博士3年，无需雇主担保", "必须先拿雇主CoS才能申请", "只允许创业不能工作", "只适用于美国毕业生"],
+    answer: 0,
+    note: "第一周资料将PSW/Graduate Visa作为英国身份基础。"
+  },
+  {
+    week: 2,
+    q: "第二周考核给学生推荐方案时，最重要的起点是什么？",
+    options: ["先判断学生背景、目标国家、毕业时间、专业和求职阶段", "直接推荐最贵产品", "只问家长预算", "只讲成功案例不做诊断"],
+    answer: 0,
+    note: "第二周的核心是结合第一周产品知识做定制化方案。"
+  },
+  {
+    week: 2,
+    q: "热门专业考核不需要重点覆盖哪一项？",
+    options: ["办公室座位安排", "发展路径", "代表企业", "岗位要求与面试流程"],
+    answer: 0,
+    note: "考核要求覆盖路径、企业、岗位、面试、薪资。"
+  },
+  {
+    week: 2,
+    q: "成功案例讲述中最应该包含什么？",
+    options: ["学生背景、专业、实习经历、结果、蔓藤如何帮助", "只讲企业名字", "只讲价格", "只讲导师头衔"],
+    answer: 0,
+    note: "资料明确要求讲清学生背景、录取结果和服务动作。"
+  },
+  {
+    week: 3,
+    q: "客户说“如果没有大厂我们就不考虑”，更合适的回应方向是？",
+    options: ["先解释规划过程、能力匹配和名企路径，再说明大厂资源与现实门槛", "直接承诺一定大厂", "说没有办法", "立刻降价"],
+    answer: 0,
+    note: "Role Play重点是异议处理，不是简单承诺。"
+  },
+  {
+    week: 3,
+    q: "介绍实习服务时，哪句话更符合资料中的表达？",
+    options: ["实习和全职不是固定商品，需要通过规划、技能提升、简历、投递和内推组合实现", "花钱就可以买到任何岗位", "只要上录播课就一定找到工作", "只负责发岗位链接"],
+    answer: 0,
+    note: "第三周话术强调过程和组合拳。"
+  },
+  {
+    week: 4,
+    q: "合作方要求顾问走私单时应该怎么处理？",
+    options: ["坚决拒绝并明确合作红线", "默认接受", "私下报价", "绕开公司流程"],
+    answer: 0,
+    note: "第四周考核明确强调私单红线。"
+  },
+  {
+    week: 4,
+    q: "B端合作返佣基础口径是什么？",
+    options: ["通常按20%返佣，并结合项目和合作框架沟通", "所有项目45%", "不能返佣", "按学生GPA返佣"],
+    answer: 0,
+    note: "第四周资料明确B单合作返佣20%，议价需谨慎处理。"
+  }
+];
+
+const scenarios = [
+  {
+    title: "To C：JHU生物统计新生",
+    type: "客户咨询",
+    prompt: "学生今年9月去 JHU 读生物统计，毕业后想在美国找工作。家长希望知道应该怎么规划，以及 Pro 和 VIP 的差异。",
+    must: ["背景诊断", "时间线", "岗位方向", "实习", "Pro", "VIP", "差距分析", "内推"],
+    rubric: "优秀回答应先确认毕业时间和身份路径，再推荐实习/求职组合，说明Pro与VIP在服务深度、内推、保障和价格上的区别。"
+  },
+  {
+    title: "To C：客户质疑企业质量",
+    type: "异议处理",
+    prompt: "客户说：你们帮学生找实习一般是什么企业？华人企业我不考虑，我只要大厂。",
+    must: ["规划", "能力匹配", "企业资源", "大厂", "过程", "案例", "风险"],
+    rubric: "优秀回答应避免硬承诺，解释匹配逻辑、服务过程、名企资源和案例，同时管理预期。"
+  },
+  {
+    title: "To B：合作方返佣议价",
+    type: "机构合作",
+    prompt: "合作方问：别家能给45%，你们为什么只有20%？你们能不能私下给顾问更高比例？",
+    must: ["20%", "红线", "合规", "产品价值", "长期合作", "培训支持", "物料"],
+    rubric: "优秀回答应守住红线，解释返佣口径，转向产品质量、交付稳定、培训和市场支持。"
+  },
+  {
+    title: "To B：大机构维护拜访",
+    type: "合作维护",
+    prompt: "你要拜访一家大型留学机构，请准备沟通框架，目标是拿到培训机会和年度签约计划。",
+    must: ["对接人", "负责人", "销售冠军", "文案部门", "产品收费", "培训频率", "拜访频率", "年度目标"],
+    rubric: "优秀回答应覆盖大机构维护十问，并形成下一步行动计划。"
+  }
+];
+
+const weeklyDetails = [
+  {
+    id: "week1",
+    title: "第一周：把基础背熟，并能讲得像自己的话",
+    materials: ["第一周-考核问题-职规师.docx", "第一周-问答.docx", "Daily Work & Orientation Plan.xlsx", "蔓藤教育公司介绍.pdf", "产品价格表"],
+    standards: ["公司介绍、优势、CEO/导师/企业/服务/科技资源", "愿景、使命、价值观、成功公式、三量三自三同等文化概念", "CPT/OPT/H1B与英国签证基础", "美国产品、英国产品、中国产品的分类、价格、适合学生和退费项"],
+    methods: ["口诀法：把愿景、使命、价值观、三量三自三同做成短句反复自测", "对比表法：CPT/OPT/H1B按定义、申请要求、时间、风险四列记忆", "产品归类法：先记系列，再记项目，再记适合学生、价格、内容、退费", "费曼法：每天用3分钟向虚拟客户解释一个产品，讲不顺的地方回到资料"],
+    mock: "随机抽1个文化问题、1个身份问题、1个产品问题，录音3-5分钟后自评。"
+  },
+  {
+    id: "week2",
+    title: "第二周：从资料记忆进入学生分析和方案推荐",
+    materials: ["第二周考核内容及要点.docx", "第二周/考核要点.docx", "五大专业介绍", "成功案例文件夹", "新人培训笔记中的案例截图"],
+    standards: ["根据学生背景推荐方案", "掌握五大热门专业的发展路径、代表企业、岗位要求、面试流程和薪资", "能讲出每个专业的成功案例", "每个专业至少记住1-2位导师背景"],
+    methods: ["画像拆解法：学校、专业、年级、毕业时间、国家、身份、实习经历、目标", "一案四讲法：学生背景、痛点、蔓藤动作、最终结果", "专业卡片法：每个专业做一张路径/企业/岗位/面试/导师卡", "方案树法：背景提升、实习、就业、中美双保险按目标和时间线分流"],
+    mock: "给定一个学生画像，输出：专业判断、风险点、推荐产品、导师/案例举例和下一步推进。"
+  },
+  {
+    id: "week3",
+    title: "第三周：To C美国咨询Role Play，以签约为目标",
+    materials: ["第三周考核重点 ---toc role play.docx", "往期优秀考核视频", "咨询话术参考", "成功案例"],
+    standards: ["完成客户需求诊断", "解释实习/就业不是商品而是规划过程", "处理大厂、价格、企业质量、竞品等异议", "完成产品价值表达和促签收口"],
+    methods: ["五步咨询法：开场建立信任、提问诊断、差距分析、方案建议、确认下一步", "异议转译法：把“太贵/只要大厂/不考虑华人企业”转成真实担心", "证据链法：方法论、导师、企业资源、案例、交付过程一起证明", "复盘法：每次Role Play后标记漏问、乱承诺、价值表达不足"],
+    mock: "使用真实学生画像做10轮模拟，覆盖价格、大厂、远程实习、OPT、竞品等场景。"
+  },
+  {
+    id: "week4",
+    title: "第四周：To C英国与To B合作方沟通",
+    materials: ["第四周考核重点 --2b端role play.docx", "四大机构合作框架", "英国产品培训资料", "竞品对比表"],
+    standards: ["掌握合作方产品和报价", "能解释20%返佣与合作规则", "坚守私单红线", "能围绕合作方需求、分润、培训、物料和竞品完成洽谈"],
+    methods: ["合作十问法：对接人、负责人、销售冠军、文案部门、收费、打包、福利、培训频率、拜访频率、年度目标", "红线优先法：先守合规，再谈灵活合作", "竞品对比法：从服务深度、导师资源、结果保障、交付过程讲差异", "会议纪要法：每次沟通后沉淀联系人、机会点、下一步动作"],
+    mock: "模拟机构顾问、业务负责人和渠道负责人三类角色，练习返佣议价、物料索取和案例追问。"
+  }
+];
+
+const transitions = {
+  week1: {
+    title: "你已经看见蔓藤的全貌了",
+    text: "接下来，我们会把这些基础知识变成可以面对学生和家长时使用的判断力。准备好了，就进入第一周，把基础掌握到心里。",
+    next: "进入第一周学习"
+  },
+  week2: {
+    title: "基础正在变成你的底气",
+    text: "当公司、产品和身份政策开始熟悉之后，下一步就是学会判断不同学生该走哪条路。让我们进入第二周，开始练习方案思维。",
+    next: "进入第二周学习"
+  },
+  week3: {
+    title: "你已经不只是记资料了",
+    text: "现在你会开始把专业、案例和产品组合讲成一个可信方案。第三周会进入To C美国咨询场景，练习听懂客户、分析需求、给出路径。",
+    next: "进入第三周学习"
+  },
+  week4: {
+    title: "咨询能力需要在场景里长出来",
+    text: "完成美国To C训练后，我们继续进入英国To C和To B合作开拓。你会练习更复杂的沟通：既要专业，也要合规和长期主义。",
+    next: "进入第四周学习"
+  },
+  score: {
+    title: "四周学习不是终点",
+    text: "完成四周后，你将带着积分、能力图和复盘建议进入第5周带教。真正的成长会在真实咨询、真人Role和每一次复盘里继续发生。",
+    next: "查看量化及评分"
+  }
+};
+
+const materialLinks = {
+  "第一周-考核问题-职规师.docx": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E7%AC%AC%E4%B8%80%E5%91%A8-%E8%80%83%E6%A0%B8%E9%97%AE%E9%A2%98-%E8%81%8C%E8%A7%84%E5%B8%88.docx",
+  "第一周-问答.docx": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E7%AC%AC%E4%B8%80%E5%91%A8-%E9%97%AE%E7%AD%94.docx",
+  "Daily Work & Orientation Plan.xlsx": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/New%20Orientation/Daily%20Work%20%26%20Orientation%20Plan.xlsx",
+  "蔓藤教育公司介绍.pdf": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E8%94%93%E8%97%A4%E6%95%99%E8%82%B2%E5%85%AC%E5%8F%B8%E4%BB%8B%E7%BB%8D.pdf",
+  "产品价格表": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/New%20Orientation/2026%E8%94%93%E8%97%A4%E6%95%99%E8%82%B2%E4%BA%A7%E5%93%81%E4%BB%B7%E6%A0%BC%E8%A1%A80420.xlsx",
+  "第二周考核内容及要点.docx": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E7%AC%AC%E4%BA%8C%E5%91%A8%E8%80%83%E6%A0%B8%E5%86%85%E5%AE%B9%E5%8F%8A%E8%A6%81%E7%82%B9%20s%20t.docx",
+  "第二周/考核要点.docx": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E7%AC%AC%E4%BA%8C%E5%91%A8/%E8%80%83%E6%A0%B8%E8%A6%81%E7%82%B9.docx",
+  "五大专业介绍": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E7%AC%AC%E4%BA%8C%E5%91%A8/%E4%BA%94%E5%A4%A7%E4%B8%93%E4%B8%9A%E4%BB%8B%E7%BB%8D/",
+  "成功案例文件夹": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E6%88%90%E5%8A%9F%E6%A1%88%E4%BE%8B/",
+  "新人培训笔记中的案例截图": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E6%96%B0%E4%BA%BA%E5%9F%B9%E8%AE%AD%E7%AC%94%E8%AE%B0.xlsx",
+  "第三周考核重点 ---toc role play.docx": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E7%AC%AC%E4%B8%89%E5%91%A8%E8%80%83%E6%A0%B8%E9%87%8D%E7%82%B9%20---toc%20role%20play%20.docx",
+  "往期优秀考核视频": "https://mentorx-cn.feishu.cn/drive/folder/N5e6fmqwtlyhRhdJnpdcCVZenjf",
+  "咨询话术参考": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E7%AC%AC%E4%B8%89%E5%91%A8%E8%80%83%E6%A0%B8%E9%87%8D%E7%82%B9%20---toc%20role%20play%20.docx",
+  "成功案例": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E6%88%90%E5%8A%9F%E6%A1%88%E4%BE%8B/",
+  "第四周考核重点 --2b端role play.docx": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E7%AC%AC%E5%9B%9B%E5%91%A8%E8%80%83%E6%A0%B8%E9%87%8D%E7%82%B9%20%20--2b%20%E7%AB%AF%E7%9A%84role%20play%20%20.docx",
+  "四大机构合作框架": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/2025%E5%9B%9B%E5%A4%A7%E6%9C%BA%E6%9E%84%E5%90%88%E4%BD%9C%E6%A1%86%E6%9E%B64.pptx",
+  "英国产品培训资料": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E8%8B%B1%E5%9B%BD/",
+  "竞品对比表": "file:///C:/Users/Administrator/OneDrive/Desktop/Mentorx/%E7%AB%9E%E5%93%81/"
+};
+
+const extraQuestions = [
+  ["第一周中，记忆产品体系最推荐的方法是什么？", ["产品归类法：系列-项目-学生-价格-内容-退费", "只背价格", "只看案例", "只问同事"], 0, 1],
+  ["CPT更适合描述为哪种许可？", ["学习期间与专业相关的校外实习许可", "毕业后抽签工签", "英国毕业生签证", "美国绿卡"], 0, 1],
+  ["H1B通常由谁发起？", ["美国雇主", "学生本人直接无雇主申请", "学校宿舍", "培训机构"], 0, 1],
+  ["蔓藤销售三部曲是？", ["找对人、说对话、做规划", "看价格、发海报、等成交", "报名、上课、毕业", "投放、曝光、复购"], 0, 1],
+  ["讲产品时最不应该只做什么？", ["只背价格，不讲适合学生和服务内容", "讲适合学生", "讲退费项", "讲服务周期"], 0, 1],
+  ["第二周做学生方案推荐时，首先要判断什么？", ["学生画像和目标", "今天心情", "办公室安排", "资料文件大小"], 0, 2],
+  ["五大专业学习应形成什么输出？", ["路径、企业、岗位、面试、薪资、导师和案例", "只记专业英文名", "只记排名", "只记截图"], 0, 2],
+  ["成功案例讲述最需要体现蔓藤的什么？", ["具体帮助动作和结果", "文件页码", "图片颜色", "顾问昵称"], 0, 2],
+  ["导师背景记忆应优先记什么？", ["姓名、学校、企业、岗位和可对应专业", "星座", "头像颜色", "办公室位置"], 0, 2],
+  ["给JHU生物统计学生推荐方案时，哪项最重要？", ["结合毕业时间、身份、专业方向和实习基础规划", "只推荐最高价", "只说祝你好运", "只讲英国学校"], 0, 2],
+  ["To C开场最重要的目标是什么？", ["建立信任并诊断需求", "立刻报价", "回避问题", "只发合同"], 0, 3],
+  ["客户说太贵时，优先应该回应什么？", ["解释目标、服务路径、风险和不同方案差异", "马上承诺最低价", "结束沟通", "否定客户"], 0, 3],
+  ["客户只要大厂时，应该避免什么？", ["无条件承诺一定大厂", "解释能力匹配", "讲服务过程", "讲案例"], 0, 3],
+  ["解释实习服务时，核心观点是什么？", ["岗位不是商品，需要规划和能力建设", "岗位可以随便购买", "不用准备", "只靠运气"], 0, 3],
+  ["Role Play复盘应记录什么？", ["漏问点、异议处理、价值表达、下一步动作", "天气", "字体", "文件大小"], 0, 3],
+  ["To B沟通中遇到私单要求应如何处理？", ["坚决拒绝并说明红线", "默许", "私下收款", "绕开公司"], 0, 4],
+  ["合作方维护十问不包括哪项？", ["对方午餐口味", "对接负责人", "销售冠军", "年度签约计划"], 0, 4],
+  ["20%返佣被质疑时，回应重点是什么？", ["合规口径、长期合作、产品价值和市场支持", "随口答应45%", "攻击竞品", "拒绝沟通"], 0, 4],
+  ["To B材料准备应优先包含什么？", ["公司介绍、产品报价、成功案例、合作支持", "个人照片", "无关新闻", "空白表格"], 0, 4],
+  ["第四周能力目标更接近哪一项？", ["能独立与机构合作方做专业、合规、有计划的沟通", "只会背公司愿景", "只会做选择题", "只会打开网页"], 0, 4],
+  ["入门小测的作用是什么？", ["了解新人对留学和就业基础知识的起点", "淘汰新人", "代替全部培训", "统计浏览器版本"], 0, 1],
+  ["每日学习节奏建议是什么？", ["阅读资料、完成任务、做题、记录疑问、复盘", "只看视频", "只做Role Play", "只看价格"], 0, 1],
+  ["4个月综合评估应关注什么？", ["培训分数、实操表现、客户沟通、合规和协作", "只看第一天表现", "只看阅读时间", "只看页面颜色"], 0, 4],
+  ["新人获得标签的依据应该是什么？", ["题库、Role Play、每周考核和实操表现", "随机", "生日", "座位"], 0, 4],
+  ["英国方向学习需要特别覆盖什么？", ["Graduate Visa、Skilled Worker、HPI和英国产品", "美国CPT即可", "只学中国案例", "只学返佣"], 0, 4],
+  ["第三周To C美国Role Play最核心的考核目标是？", ["以签约为目标完成综合咨询", "背出文件名", "只回答身份政策", "只讲公司历史"], 0, 3],
+  ["第二周方案树中，背景提升学生通常优先考虑什么？", ["项目实践、推荐信、能力与申请背景增强", "H1B抽签", "机构返佣", "私单"], 0, 2],
+  ["即将毕业且想在美国就业的学生，方案应重点考虑什么？", ["实习/就业服务、技能差距、投递和身份时间线", "只做高中项目", "只看英国学校", "只做职业测评"], 0, 2],
+  ["优秀Role Play回答通常必须包含什么？", ["诊断、方案、证据、风险、下一步", "只说可以", "只发价格", "只讲一句口号"], 0, 3],
+  ["面对竞品对比，最稳妥的表达方式是？", ["讲清自身服务深度、导师资源、过程管理和保障差异", "贬低所有竞品", "不回答", "只降价"], 0, 4]
+].map(([q, options, answer, week]) => ({ q, options, answer, week, note: "这道题来自Orientation学习框架，用于刷题复习和考核前自测。" }));
+
+questions.push(...extraQuestions);
+
+scenarios.push(
+  {
+    title: "To C：国内985 + 康奈尔ECE研一",
+    type: "学生画像",
+    prompt: "学生国内985本科，康奈尔ECE硕士今年9月入学，想找明年暑假实习，也想了解全职规划。",
+    must: ["时间线", "CPT", "暑期实习", "ECE", "导师", "项目实践", "内推", "全职"],
+    rubric: "优秀回答要把研一暑期实习和毕业全职拆成两条路径，说明技能补强、项目实践、投递节奏和身份限制。"
+  },
+  {
+    title: "To C：NYU市场营销一年OPT",
+    type: "学生画像",
+    prompt: "学生本科帕森斯服装设计，硕士NYU市场营销，只有一年OPT，2026年5月毕业，担心找不到美国工作。",
+    must: ["OPT", "市场营销", "时间紧迫", "实习", "岗位方向", "案例", "Pro", "风险"],
+    rubric: "优秀回答要先识别一年OPT和毕业时间风险，再给出岗位方向、补实习、投递和保就业方案。"
+  },
+  {
+    title: "To C：澳洲悉尼大学金工回国求职",
+    type: "学生画像",
+    prompt: "澳洲悉尼大学硕士，金融工程，没有实习经验，明年5月毕业，想回国求职。",
+    must: ["金融工程", "回国", "实习经历", "简历", "导师", "中国就业", "时间线"],
+    rubric: "优秀回答要把专业方向、国内岗位、实习补强、简历和面试准备串成可执行规划。"
+  },
+  {
+    title: "To C：建筑转CS Align",
+    type: "学生画像",
+    prompt: "本科建筑学，硕士东北大学CS Align项目，今年9月入学，2年半毕业，想在美国找到工作。",
+    must: ["转专业", "CS", "基础补强", "项目", "实习", "长期规划", "岗位"],
+    rubric: "优秀回答要识别转专业基础差距，用长期时间线安排课程、项目、实习和全职求职。"
+  },
+  {
+    title: "To C：USC大三经济学有绿卡",
+    type: "学生画像",
+    prompt: "USC大三，经济学专业，有绿卡身份，想本科毕业先工作，不确定能找什么岗位。",
+    must: ["经济学", "绿卡", "本科就业", "岗位方向", "BA", "金融", "实习"],
+    rubric: "优秀回答要利用身份优势，给出经济学可转岗位、实习补强和产品组合建议。"
+  },
+  {
+    title: "To C：华威会计金融英国就业",
+    type: "英国方向",
+    prompt: "华威大学大二会计金融学生，毕业后希望留英国工作，家长想知道会计方向就业路径和项目选择。",
+    must: ["英国", "会计", "Graduate Visa", "Skilled Worker", "实习", "雇主", "案例"],
+    rubric: "优秀回答要覆盖英国身份、会计岗位路径、雇主赞助逻辑、实习准备和英国产品。"
+  },
+  {
+    title: "To B：机构问物料和讲座支持",
+    type: "机构合作",
+    prompt: "合作方说：我们顾问不懂你们产品，你们能不能提供物料、讲座和学生评估支持？",
+    must: ["物料", "讲座", "培训", "学生评估", "合作方式", "负责人", "下一步"],
+    rubric: "优秀回答要明确市场支持清单，并提出培训主题、频率、参会对象和下一步安排。"
+  },
+  {
+    title: "To B：合作方追问竞品差异",
+    type: "机构合作",
+    prompt: "合作方问：你们和DBC、OSG这类竞品有什么区别？为什么我应该优先推你们？",
+    must: ["竞品", "导师", "案例", "交付", "结果保障", "产品体系", "合作收益"],
+    rubric: "优秀回答要避免攻击竞品，从产品体系、导师资源、交付过程、案例和合作收益讲差异。"
+  }
+);
+
+const storage = (() => {
+  try {
+    localStorage.setItem("__mentorx_test__", "1");
+    localStorage.removeItem("__mentorx_test__");
+    return localStorage;
+  } catch (error) {
+    const memory = {};
+    return {
+      getItem(key) {
+        return Object.prototype.hasOwnProperty.call(memory, key) ? memory[key] : null;
+      },
+      setItem(key, value) {
+        memory[key] = String(value);
+      },
+      removeItem(key) {
+        delete memory[key];
+      }
+    };
+  }
+})();
+
+const state = JSON.parse(storage.getItem("mentorxTrainingState") || "{}");
+state.doneTasks ||= {};
+state.correct ||= {};
+state.attempts ||= {};
+state.readingSeconds ||= 0;
+state.roleplayBest ||= 0;
+state.evidence ||= [];
+state.currentQuestion ||= 0;
+
+function save() {
+  storage.setItem("mentorxTrainingState", JSON.stringify(state));
+}
+
+function pct(n) {
+  return Math.max(0, Math.min(100, Math.round(n)));
+}
+
+function renderWeeks() {
+  const wrap = document.getElementById("weekGrid");
+  wrap.innerHTML = plan.map(w => `
+    <article class="week-card">
+      <p class="eyebrow">Week ${w.week}</p>
+      <h3>${w.title}</h3>
+      <p>${w.goal}</p>
+      <p class="coach-note">${w.encouragement}</p>
+      <ul>${w.topics.map(t => `<li>${t}</li>`).join("")}</ul>
+      <div class="tag-row">
+        <span class="tag">每周测试</span>
+        <span class="tag">考核：${w.test}</span>
+      </div>
+    </article>
+  `).join("");
+}
+
+function renderWeekDetails() {
+  weeklyDetails.forEach((w, index) => {
+    const el = document.getElementById(w.id);
+    if (!el) return;
+    el.innerHTML = `
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Week ${index + 1} Learning Framework</p>
+          <h2>${w.title}</h2>
+        </div>
+      </div>
+      <div class="detail-grid">
+        <article class="learning-frame">
+          <h3>相关资料</h3>
+          <ul>${w.materials.map(x => `<li>${materialLinks[x] ? `<a href="${materialLinks[x]}" target="_blank">${x}</a>` : x}</li>`).join("")}</ul>
+        </article>
+        <article class="learning-frame">
+          <h3>考核要求</h3>
+          <ul>${w.standards.map(x => `<li>${x}</li>`).join("")}</ul>
+        </article>
+        <article class="method-card">
+          <h3>记忆与学习方法</h3>
+          <ul>${w.methods.map(x => `<li>${x}</li>`).join("")}</ul>
+        </article>
+        <article class="method-card">
+          <h3>刷题与模拟考核</h3>
+          <ul>
+            <li>本周题库：${questions.filter(q => q.week === index + 1).length}题，答错必须重做直到答对。</li>
+            <li>${w.mock}</li>
+            <li>完成后进入Role Play区，选择对应场景进行文字模拟并获得练习分。</li>
+          </ul>
+        </article>
+      </div>
+      <div class="next-flow" data-week-flow="${index + 1}">
+        <button class="ghost mark-read" data-week="${index + 1}">我已读完本周资料，解锁下一步</button>
+        <a href="#evidence" class="flow-button light locked-step" data-step-week="${index + 1}" data-target="note">第二步：提交学习笔记</a>
+        <a href="#quiz" class="flow-button locked-step" data-step-week="${index + 1}" data-target="quiz">第三步：开始刷题</a>
+        <a href="#roleplay" class="flow-button secondary locked-step" data-step-week="${index + 1}" data-target="roleplay">第四步：进入Mock练习</a>
+        <a href="#evidence" class="flow-button light locked-step" data-step-week="${index + 1}" data-target="evidence">第五步：上传真人Role/截屏拿积分</a>
+        <span class="unlock-note" data-unlock-note="${index + 1}">请先完成本周资料阅读，再提交笔记、刷题、Mock和上传证明。</span>
+      </div>
+      <div class="stage-transition">
+        <strong>${transitions[w.id]?.title || "继续前进"}</strong>
+        <span>${transitions[w.id]?.text || "稳稳完成这一阶段，再进入下一步。"}</span>
+        <a href="#${index < weeklyDetails.length - 1 ? weeklyDetails[index + 1].id : "score"}">${index < weeklyDetails.length - 1 ? transitions[weeklyDetails[index + 1].id].next : transitions.score.next}</a>
+      </div>
+    `;
+  });
+  document.querySelectorAll(".mark-read").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const key = `week-read-${btn.dataset.week}`;
+      state.doneTasks[key] = true;
+      save();
+      showDailySuccess("恭喜你完成了本周资料阅读。下一步请先提交学习笔记，再进入刷题和Mock。真正的结果要经得起周测评哟，刷题、Mock、真人Role、上传最后的截屏都是可以积分的。");
+      updateWeekUnlocks();
+      updateMetrics();
+    });
+  });
+  document.querySelectorAll(".locked-step").forEach(link => {
+    link.addEventListener("click", event => {
+      const week = link.dataset.stepWeek;
+      if (!state.doneTasks[`week-read-${week}`]) {
+        event.preventDefault();
+        showDailySuccess("先别急，我们先把本周资料读完。读完后请按顺序提交学习笔记、刷题、Mock、上传真人Role或截屏，这样训练会更扎实，也更经得起周测评。");
+      }
+    });
+  });
+  updateWeekUnlocks();
+}
+
+function updateWeekUnlocks() {
+  document.querySelectorAll(".locked-step").forEach(link => {
+    const unlocked = !!state.doneTasks[`week-read-${link.dataset.stepWeek}`];
+    link.classList.toggle("is-locked", !unlocked);
+  });
+  document.querySelectorAll("[data-unlock-note]").forEach(note => {
+    const unlocked = !!state.doneTasks[`week-read-${note.dataset.unlockNote}`];
+    note.textContent = unlocked ? "已解锁：现在请按顺序提交学习笔记、刷题、Mock，并上传真人Role或练习证明获得积分。" : "请先完成本周资料阅读，再提交笔记、刷题、Mock和上传证明。";
+  });
+}
+
+function renderTasks() {
+  const wrap = document.getElementById("taskBoard");
+  wrap.innerHTML = dailyTasks.map((tasks, dayIndex) => `
+    <article class="task-day">
+      <h3>${dayIndex < 6 ? `第${dayIndex + 1}天` : "第5周衔接"}</h3>
+      ${tasks.map((task, taskIndex) => {
+        const id = `${dayIndex}-${taskIndex}`;
+        return `<label><input type="checkbox" data-task="${id}" ${state.doneTasks[id] ? "checked" : ""}> ${task}</label>`;
+      }).join("")}
+    </article>
+  `).join("");
+  wrap.querySelectorAll("input").forEach(input => {
+    input.addEventListener("change", () => {
+      state.doneTasks[input.dataset.task] = input.checked;
+      save();
+      const day = input.dataset.task.split("-")[0];
+      const dayDone = dailyTasks[day].every((_, index) => state.doneTasks[`${day}-${index}`]);
+      if (dayDone) {
+        showDailySuccess("恭喜你完成今天的培训时长和任务。但是真正的结果我们要经得起周测评哟，请多加练习。你可以多刷题、多用Mock练习，也可以找资深前辈做真人Role。学习笔记、刷题、Mock、真人Role和上传截屏都可以积分。");
+      }
+      updateMetrics();
+    });
+  });
+}
+
+function showDailySuccess(message) {
+  const box = document.getElementById("dailySuccess");
+  if (!box) return;
+  box.classList.add("complete");
+  box.innerHTML = `<strong>阶段完成</strong><span>${message}</span><a href="#evidence">写笔记/上传证明</a><a href="#quiz">去刷题</a><a href="#roleplay">去Mock练习</a>`;
+}
+
+function saveEvidence() {
+  const type = document.getElementById("evidenceType").value;
+  const note = document.getElementById("evidenceNote").value.trim();
+  const file = document.getElementById("evidenceFile").files[0];
+  if (!note && !file) {
+    document.getElementById("evidenceResult").className = "feedback bad";
+    document.getElementById("evidenceResult").textContent = "请至少填写一段学习记录，或选择一张截图。";
+    return;
+  }
+  state.evidence.push({
+    type,
+    note,
+    fileName: file ? file.name : "",
+    time: new Date().toLocaleString("zh-CN")
+  });
+  save();
+  document.getElementById("evidenceResult").className = "feedback good";
+  document.getElementById("evidenceResult").textContent = `已保存：${type}。本项计入学习证明积分，带教复盘时可以作为依据。`;
+  document.getElementById("evidenceNote").value = "";
+  document.getElementById("evidenceFile").value = "";
+  updateMetrics();
+}
+
+function renderQuizControls() {
+  const select = document.getElementById("quizWeek");
+  select.innerHTML = `<option value="0">学前小测</option>` + plan.map(w => `<option value="${w.week}">第${w.week}周</option>`).join("");
+  select.addEventListener("change", () => {
+    state.currentQuestion = questions.findIndex(q => q.week === Number(select.value));
+    save();
+    renderQuestion();
+  });
+}
+
+function renderQuestion() {
+  const q = questions[state.currentQuestion] || questions[0];
+  document.getElementById("quizWeek").value = q.week;
+  const card = document.getElementById("questionCard");
+  card.innerHTML = `
+    <p class="eyebrow">Week ${q.week}</p>
+    <h3>${q.q}</h3>
+    ${q.options.map((opt, index) => `<button class="option" data-index="${index}">${String.fromCharCode(65 + index)}. ${opt}</button>`).join("")}
+  `;
+  document.getElementById("quizFeedback").textContent = "答错会保留本题，直到答对后才能稳定累计分数。";
+  document.getElementById("quizFeedback").className = "feedback";
+  card.querySelectorAll(".option").forEach(btn => {
+    btn.addEventListener("click", () => answerQuestion(q, Number(btn.dataset.index), btn));
+  });
+}
+
+function answerQuestion(q, index, btn) {
+  const key = questions.indexOf(q);
+  state.attempts[key] = (state.attempts[key] || 0) + 1;
+  const feedback = document.getElementById("quizFeedback");
+  document.querySelectorAll(".option").forEach(b => b.classList.remove("correct", "wrong"));
+  if (index === q.answer) {
+    state.correct[key] = true;
+    btn.classList.add("correct");
+    feedback.textContent = `正确。${q.note}`;
+    feedback.className = "feedback good";
+  } else {
+    btn.classList.add("wrong");
+    feedback.textContent = `还不对，请重做。本题提示：${q.note}`;
+    feedback.className = "feedback bad";
+  }
+  save();
+  updateMetrics();
+}
+
+function nextQuestion() {
+  state.currentQuestion = (state.currentQuestion + 1) % questions.length;
+  save();
+  renderQuestion();
+}
+
+function renderScenarios() {
+  const select = document.getElementById("scenarioSelect");
+  select.innerHTML = scenarios.map((s, i) => `<option value="${i}">${s.title}</option>`).join("");
+  select.addEventListener("change", renderScenario);
+  renderScenario();
+}
+
+function renderScenario() {
+  const scenario = scenarios[Number(document.getElementById("scenarioSelect").value || 0)];
+  document.getElementById("scenarioCard").innerHTML = `
+    <p class="eyebrow">${scenario.type}</p>
+    <h3>${scenario.title}</h3>
+    <dl>
+      <dt>场景</dt><dd>${scenario.prompt}</dd>
+      <dt>必须覆盖</dt><dd>${scenario.must.join("、")}</dd>
+      <dt>评分标准</dt><dd>${scenario.rubric}</dd>
+    </dl>
+  `;
+}
+
+function scoreRoleplay() {
+  const scenario = scenarios[Number(document.getElementById("scenarioSelect").value || 0)];
+  const text = document.getElementById("roleplayAnswer").value.trim();
+  const hit = scenario.must.filter(k => text.toLowerCase().includes(k.toLowerCase()));
+  const lengthScore = Math.min(25, Math.floor(text.length / 16));
+  const coverageScore = Math.round((hit.length / scenario.must.length) * 55);
+  const structureScore = ["首先", "其次", "最后", "建议", "下一步", "风险", "确认"].some(k => text.includes(k)) ? 20 : 8;
+  const score = Math.min(100, coverageScore + lengthScore + structureScore);
+  state.roleplayBest = Math.max(state.roleplayBest, score);
+  save();
+  const result = document.getElementById("roleplayResult");
+  result.className = score >= 75 ? "feedback good" : "feedback bad";
+  result.innerHTML = `本次 ${score} 分，已覆盖关键词：${hit.length ? hit.join("、") : "暂无"}。${score >= 75 ? "结构基本完整，可以进入人工复盘。" : "建议补足诊断、产品价值、风险管理和下一步动作。"}`;
+  updateMetrics();
+}
+
+function updateMetrics() {
+  const totalTasks = dailyTasks.flat().length;
+  const done = Object.keys(state.doneTasks).filter(key => !key.startsWith("week-read-") && state.doneTasks[key]).length;
+  const correct = Object.values(state.correct).filter(Boolean).length;
+  const reading = Math.min(100, state.readingSeconds / (60 * 40) * 100);
+  const readWeeks = [1, 2, 3, 4].filter(w => state.doneTasks[`week-read-${w}`]).length;
+  const taskScore = done / totalTasks * 25;
+  const quizScore = correct / questions.length * 35;
+  const roleScore = state.roleplayBest * 0.25;
+  const readingScore = reading * 0.12;
+  const evidenceScore = Math.min(8, state.evidence.length * 2);
+  const final = pct(taskScore + quizScore + roleScore + readingScore + evidenceScore);
+  const ability = {
+    "资料吸收": pct(reading * 0.55 + readWeeks * 11.25),
+    "基础记忆": pct(correct / questions.length * 100),
+    "方案判断": pct((questions.filter((q, i) => q.week === 2 && state.correct[i]).length / Math.max(1, questions.filter(q => q.week === 2).length)) * 100),
+    "咨询表达": pct(state.roleplayBest),
+    "复盘自驱": pct(Math.min(100, done / totalTasks * 70 + state.evidence.length * 6)),
+    "合规合作": pct((questions.filter((q, i) => q.week === 4 && state.correct[i]).length / Math.max(1, questions.filter(q => q.week === 4).length)) * 100)
+  };
+
+  document.getElementById("overallRing").textContent = `${final}%`;
+  document.getElementById("overallRing").style.background = `conic-gradient(var(--blue) ${final * 3.6}deg, #e6ebf5 0deg)`;
+  document.getElementById("readingMinutes").textContent = `${Math.floor(state.readingSeconds / 60)} 分钟`;
+  document.getElementById("quizMetric").textContent = `${correct} / ${questions.length}`;
+  document.getElementById("roleplayMetric").textContent = `${state.roleplayBest} 分`;
+  document.getElementById("stageMetric").textContent = `${state.evidence.length} 项`;
+  document.getElementById("finalScore").textContent = final;
+  drawRadar(ability);
+  const weakest = Object.entries(ability).sort((a, b) => a[1] - b[1])[0];
+  const strongest = Object.entries(ability).sort((a, b) => b[1] - a[1])[0];
+  document.getElementById("rubric").innerHTML = `
+    <h3>评分构成</h3>
+    <ul>
+      <li>阅读与学习时长：15分，40分钟以上记满。</li>
+      <li>每日任务完成：25分，覆盖Orientation、产品、专业、案例和实操。</li>
+      <li>概念题正确：35分，答错必须重做，直到答对。</li>
+      <li>Role Play模拟：25分，按关键词覆盖、表达结构和风险意识计分。</li>
+      <li>学习证明积分：最多8分，每日学习笔记、刷题截图、Mock截图、真人Role复盘和周测评结果都可以上传。</li>
+      <li>第5周开始建议由带教人加入人工评分：真实咨询旁听、CRM记录、复盘质量和独立跟进能力。</li>
+      <li>第4个月试用期综合评估：培训分数、签约/转化过程指标、客户沟通质量、合规意识、团队协作。</li>
+    </ul>
+    <h3>能力评语</h3>
+    <p>你当前最突出的维度是 <strong>${strongest[0]}</strong>（${strongest[1]}分）。这说明你已经在这个方向建立了不错的基础，可以继续把它转化成真实咨询中的稳定表现。</p>
+    <p>下一阶段最值得加强的是 <strong>${weakest[0]}</strong>（${weakest[1]}分）。建议你围绕这个维度多刷题、多做Mock，并找资深前辈做一次真人Role复盘。学无止境，但每一次练习都会留下痕迹。</p>
+  `;
+  if (state.readingSeconds >= 60 * 30) {
+    showDailySuccess("恭喜你完成今天的培训时长。但是真正的结果我们要经得起周测评哟，请多加练习。你可以多刷题、多用Mock练习，也可以找资深前辈做真人Role。学习笔记、刷题、Mock、真人Role和上传截屏都可以积分。");
+  }
+}
+
+function drawRadar(ability) {
+  const canvas = document.getElementById("abilityRadar");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  const labels = Object.keys(ability);
+  const values = Object.values(ability);
+  const cx = canvas.width / 2;
+  const cy = canvas.height / 2 + 4;
+  const radius = 96;
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.font = "13px Microsoft YaHei, Arial";
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  for (let level = 1; level <= 4; level++) {
+    const r = radius * level / 4;
+    ctx.beginPath();
+    labels.forEach((_, i) => {
+      const a = -Math.PI / 2 + i * Math.PI * 2 / labels.length;
+      const x = cx + Math.cos(a) * r;
+      const y = cy + Math.sin(a) * r;
+      i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+    });
+    ctx.closePath();
+    ctx.strokeStyle = "#d7e8df";
+    ctx.stroke();
+  }
+  labels.forEach((label, i) => {
+    const a = -Math.PI / 2 + i * Math.PI * 2 / labels.length;
+    ctx.beginPath();
+    ctx.moveTo(cx, cy);
+    ctx.lineTo(cx + Math.cos(a) * radius, cy + Math.sin(a) * radius);
+    ctx.strokeStyle = "#e4eee9";
+    ctx.stroke();
+    const lx = cx + Math.cos(a) * (radius + 38);
+    const ly = cy + Math.sin(a) * (radius + 24);
+    ctx.fillStyle = "#344054";
+    ctx.fillText(label, lx, ly);
+  });
+  ctx.beginPath();
+  values.forEach((value, i) => {
+    const a = -Math.PI / 2 + i * Math.PI * 2 / values.length;
+    const r = radius * value / 100;
+    const x = cx + Math.cos(a) * r;
+    const y = cy + Math.sin(a) * r;
+    i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+  });
+  ctx.closePath();
+  ctx.fillStyle = "rgba(22, 132, 91, 0.18)";
+  ctx.strokeStyle = "#16845b";
+  ctx.lineWidth = 2;
+  ctx.fill();
+  ctx.stroke();
+  ctx.lineWidth = 1;
+}
+
+function tickReading() {
+  state.readingSeconds += 1;
+  const m = String(Math.floor(state.readingSeconds / 60)).padStart(2, "0");
+  const s = String(state.readingSeconds % 60).padStart(2, "0");
+  document.getElementById("timerText").textContent = `${m}:${s}`;
+  if (state.readingSeconds % 10 === 0) {
+    save();
+    updateMetrics();
+  }
+}
+
+function resetProgress() {
+  if (!confirm("确定重置本地学习进度吗？")) return;
+  storage.removeItem("mentorxTrainingState");
+  location.reload();
+}
+
+document.getElementById("nextQuestion").addEventListener("click", nextQuestion);
+document.getElementById("scoreRoleplay").addEventListener("click", scoreRoleplay);
+document.getElementById("resetBtn").addEventListener("click", resetProgress);
+document.getElementById("saveEvidence").addEventListener("click", saveEvidence);
+document.getElementById("startPretest").addEventListener("click", () => {
+  state.currentQuestion = questions.findIndex(q => q.week === 0);
+  save();
+  renderQuestion();
+});
+
+renderWeeks();
+renderWeekDetails();
+renderTasks();
+renderQuizControls();
+renderQuestion();
+renderScenarios();
+updateMetrics();
+setInterval(tickReading, 1000);
+
+</script>
+  </body>
+</html>
